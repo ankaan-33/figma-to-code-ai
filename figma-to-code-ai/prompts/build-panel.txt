@@ -1,0 +1,2 @@
+Read src/AGENTS.md first. Then use the Figma tool get_design_context to read this section, and build it in src/examples/Demo.tsx using our existing components and design tokens. Follow the annotations on the design. Match its text styles: ingredient names use TextSubheading, with the amount directly underneath in Text, in the secondary text colour. Wrap it all in a Section with padding 800 and a Flex container, so it lines up with the rest of the page. Only change Demo.tsx. Don't run any terminal commands.
+<link-to-your-figma-selection>
